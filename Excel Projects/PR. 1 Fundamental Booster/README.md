@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0E3B24,50:107C41,100:21A366&height=260&section=header&text=PR-1%20FUNDAMENTAL%20BOOSTER&fontSize=50&fontColor=FFFFFF &animation=fadeIn&desc=Excel%20Project%201&descSize=20&descAlignY=72" width="100%" alt="Fundamental Booster header">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0E3B24,50:107C41,100:21A366&height=260&section=header&text=PR-1%20FUNDAMENTAL%20BOOSTER&fontSize=50&fontColor=FFFFFF &animation=fadeIn&desc=Excel%20Project-1&descSize=20&descAlignY=72" width="100%" alt="Fundamental Booster header">
 
 <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2500&pause=700&color=21A366&center=true&vCenter=true&width=800&height=50&lines=%3DIF(You+Learn+Excel%2C+%22Level+Up%22);14+Topics+%C2%B7+3+Answer+Sheets+%C2%B7+60+Records;VLOOKUP+%E2%86%92+XLOOKUP+%E2%86%92+FILTER;From+Raw+Data+to+Smart+Answers" alt="Typing animation">
 
